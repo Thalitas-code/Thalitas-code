@@ -1,74 +1,113 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=FFB6D9&height=180&section=header&text=Olá,%20mundo!&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Bem-vindos%20ao%20meu%20cantinho%20dev%20%F0%9F%92%97&descAlignY=65&descSize=16" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=FFB6D9&height=180&section=header&text=Thalita%20Borges&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=♡%20my%20little%20coding%20world%20♡&descSize=17&descAlignY=65" />
 
-# 🌷 Thalita Borges
+<img src="https://readme-typing-svg.herokuapp.com/?font=Quicksand&size=20&duration=3000&pause=1000&color=D98AC7&center=true&vCenter=true&width=500&lines=Hello%2C+World!+%F0%9F%8C%B8;Future+Developer+%F0%9F%92%BB;Learning+something+new+every+day+%E2%9C%A8;Turning+coffee+into+code+%E2%98%95" />
 
-### 💻 Estudante de Tecnologia | Futura Desenvolvedora
+<br>
 
-<img src="https://readme-typing-svg.herokuapp.com/?font=Quicksand&size=20&duration=3000&pause=1000&color=D98AC7&center=true&vCenter=true&width=500&lines=Aprendendo+um+passo+de+cada+vez+%F0%9F%92%97;Transformando+ideias+em+c%C3%B3digo+%E2%9C%A8;Sempre+evoluindo+e+aprendendo+%F0%9F%8C%B7" />
+<img src="https://img.shields.io/badge/Student-Technology-FFB6D9?style=for-the-badge&labelColor=E6B8FF" />
+<img src="https://img.shields.io/badge/Status-Learning-DDA0DD?style=for-the-badge&labelColor=E6B8FF" />
 
 </div>
 
 ---
 
-## 🎀 Sobre mim
+## 🎀 01. About me
 
-Olá! Eu sou a **Thalita**, estudante de tecnologia e apaixonada por aprender coisas novas! 💕
+<img align="right" width="150" src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" />
 
-Atualmente estou iniciando minha jornada no mundo da programação, desenvolvendo minha lógica e aprendendo cada vez mais sobre tecnologia e desenvolvimento de software.
+Olá! Eu sou a **Thalita Borges**! ♡
 
-Gosto de desafios, de descobrir coisas novas e de transformar o aprendizado em projetos.
+Sou estudante de tecnologia e estou iniciando minha jornada no mundo da programação.
 
-🌸 **Meu objetivo é evoluir como desenvolvedora, adquirir experiência e construir projetos cada vez melhores!**
+Atualmente, estou desenvolvendo minha lógica de programação e aprendendo novas linguagens e ferramentas.
+
+Gosto de aprender coisas novas, enfrentar desafios e transformar ideias em projetos.
+
+🌷 Meu objetivo é crescer na área de tecnologia, conquistar experiência e me tornar uma desenvolvedora cada vez melhor!
+
+<br clear="right"/>
 
 ---
 
-## 💻 Linguagens que estou estudando
+## 💻 02. What I'm learning
+
+Atualmente, estou estudando:
 
 <div align="center">
+
+### ♡ Programming Languages ♡
 
 <img src="https://skillicons.dev/icons?i=c,python&theme=light" />
 
 </div>
 
-- 🔹 **C:** estudando lógica de programação, variáveis, estruturas condicionais, laços de repetição e funções.
-- 🐍 **Python:** explorando a linguagem e aprendendo seus fundamentos.
+| Linguagem | Aprendizado |
+|:---|:---|
+| 💙 C | Lógica, variáveis, condicionais, loops, vetores e funções. |
+| 💛 Python | Fundamentos da linguagem e lógica de programação. |
 
 ---
 
-## 🛠️ Tecnologias e ferramentas
+## 🖥️ 03. Tools & Technologies
 
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=vscode,github,git,windows&theme=light" />
 
+<br><br>
+
+<img src="https://img.shields.io/badge/Visual%20Studio%20Code-Beginner-B8A2E6?style=flat-square&logo=visualstudiocode&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-Learning-DDA0DD?style=flat-square&logo=github&logoColor=white" />
+
 </div>
 
 ---
 
-## 🌷 Um pouquinho sobre mim
+## 🌸 04. A little about me
 
-- 🎀 Nome: Thalita Borges
-- 💻 Área: Tecnologia e Programação
-- 📚 Atualmente estudando: Linguagem C e Python
-- 🌱 Sempre aprendendo algo novo
-- ✨ Objetivo: Me tornar uma desenvolvedora cada vez melhor
+- 🎀 **Name:** Thalita Borges
+- 💻 **Area:** Technology & Programming
+- 📚 **Currently studying:** C and Python
+- 🌱 **Learning:** Logic and software development
+- ✨ **Dream:** Becoming a great developer
+- ☕ **Fuel:** Coffee, creativity and curiosity
 
 ---
 
-## 💜 Minha jornada na programação
-
-Acredito que toda grande jornada começa com pequenos passos.
-
-Ainda estou no começo, mas cada linha de código representa um novo aprendizado e uma oportunidade de crescer.
+## 💗 05. My coding journey
 
 <div align="center">
 
 <img width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
 
-### ✨ Code, Learn & Grow! ✨
+<br>
+
+*"Every expert was once a beginner."*
+
+♡ Learning, practicing and growing every day. ♡
+
+</div>
+
+---
+
+## 🎧 06. My little corner
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/♡-Dream%20Big-FFB6D9?style=for-the-badge" />
+<img src="https://img.shields.io/badge/♡-Keep%20Learning-DDA0DD?style=for-the-badge" />
+<img src="https://img.shields.io/badge/♡-Stay%20Creative-C8A2C8?style=for-the-badge" />
+
+<br><br>
+
+```
+     /\_/\
+    ( o.o )   just a little developer
+     > ^ <    with big dreams ♡
+```
 
 </div>
 
@@ -76,10 +115,13 @@ Ainda estou no começo, mas cada linha de código representa um novo aprendizado
 
 <div align="center">
 
-### 🌸 Obrigada por visitar meu perfil! 🌸
+### 💌 Thanks for visiting my profile!
 
-*Feito com muito carinho, café e algumas linhas de código.* ☕💗
+Obrigada por conhecer meu cantinho!  
+Espero compartilhar muitos aprendizados e projetos por aqui.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,30&height=100&section=footer" />
+**Made with ♡, coffee and code.**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,30&height=120&section=footer" />
 
 </div>
