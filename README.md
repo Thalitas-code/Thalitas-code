@@ -71,10 +71,7 @@ Atualmente, estou estudando:
 - 🎀 **Name:** Thalita Borges
 - 💻 **Area:** Technology & Programming
 - 📚 **Currently studying:** C and Python
-- 🌱 **Learning:** Logic and software development
-- ✨ **Dream:** Becoming a great developer
-- ☕ **Fuel:** Coffee, creativity and curiosity
-
+- 🌱 **Hobbie:** Read Books
 ---
 
 ## 💗 05. My coding journey
@@ -124,7 +121,7 @@ Learning, practicing and growing every day.
 Obrigada por conhecer meu cantinho!  
 Espero compartilhar muitos aprendizados e projetos por aqui.
 
-**Made with ♡, coffee and code.**
+**Made with ♡, books and code.**
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,30&height=120&section=footer" />
 
