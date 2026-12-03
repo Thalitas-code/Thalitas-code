@@ -3,7 +3,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=F3B6E8&height=220&section=header&text=Thalita%20Borges&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=%E2%99%A1%20my%20little%20coding%20world%20%E2%99%A1&descSize=17&descAlignY=65" />
 
-<img src="https://readme-typing-svg.herokuapp.com/?font=Quicksand&size=20&duration=3000&pause=1000&color=D98AC7&center=true&vCenter=true&width=500&lines=Hello%2C+World!+%F0%9F%8C%B8;Future+Developer+%F0%9F%92%BB;Learning+something+new+every+day+%E2%9C%A8;Turning+book+into+code+%E2%98%95" />
+<img src="https://readme-typing-svg.herokuapp.com/?font=Quicksand&size=20&duration=3000&pause=1000&color=D98AC7&center=true&vCenter=true&width=500&lines=Hello%2C+World!+%F0%9F%8C%B8;Future+Developer+%F0%9F%92%BB;Learning+something+new+every+day+%E2%9C%A8;Turning+book+into+code" />
 
 <br>
 
