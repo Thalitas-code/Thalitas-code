@@ -1,128 +1,43 @@
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=F3B6E8&height=220&section=header&text=Thalita%20Borges&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=%E2%99%A1%20my%20little%20coding%20world%20%E2%99%A1&descSize=17&descAlignY=65" />
+![banner](https://capsule-render.vercel.app/api?type=waving&color=0:F72585,100:7209B7&height=200&section=header&text=Thalita%20Borges&fontColor=ffffff&fontSize=50&animation=fadeIn)
 
-<img src="https://readme-typing-svg.herokuapp.com/?font=Quicksand&size=20&duration=3000&pause=1000&color=D98AC7&center=true&vCenter=true&width=500&lines=Hello%2C+World!+%F0%9F%8C%B8;Future+Developer+%F0%9F%92%BB;Learning+something+new+every+day+%E2%9C%A8;Turning+book+into+code" />
-
-<br>
-
-<img src="https://img.shields.io/badge/Student-Technology-FFB6D9?style=for-the-badge&labelColor=E6B8FF" />
-<img src="https://img.shields.io/badge/Status-Learning-DDA0DD?style=for-the-badge&labelColor=E6B8FF" />
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F72585&center=true&vCenter=true&width=500&lines=Estudante+de+Engenharia+de+Software;Aprendendo+C+e+Git;Construindo+meu+caminho+na+tecnologia+%F0%9F%92%9C)](https://git.io/typing-svg)
 
 </div>
 
----
+## 🌸 Sobre mim
 
-## 🎀 01. About me
+Oi! Sou a Thalita, de Brasília. Estou no 1º semestre de Engenharia de Software
+e este é o meu espaço para registrar o que aprendo, meus erros, acertos e projetos.
 
-<img align="right" width="150" src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" />
+- 🔭 Estudando: linguagem C, lógica de programação, Git e GitHub
+- 🌱 Próximos passos: [escreva aqui o que quer aprender]
+- 💬 Pergunte-me sobre: [seu assunto favorito]
+- ✨ Curiosidade: [algo pessoal e autêntico, ex.: música, jogo ou série favorita]
 
-Olá! Eu sou a **Thalita Borges**! ♡
+## 🛠️ Tecnologias
 
-Sou estudante de tecnologia e estou iniciando minha jornada no mundo da programação.
+![C](https://img.shields.io/badge/C-7209B7?style=for-the-badge&logo=c&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F72585?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-3A0CA3?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-C77DFF?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
-Atualmente, estou desenvolvendo minha lógica de programação e aprendendo novas linguagens e ferramentas.
-
-Gosto de aprender coisas novas, enfrentar desafios e transformar ideias em projetos.
-
-🌷 Meu objetivo é crescer na área de tecnologia, conquistar experiência e me tornar uma desenvolvedora cada vez melhor!
-
-<br clear="right"/>
-
----
-
-## 💻 02. What I'm learning
-
-Atualmente, estou estudando:
+## 📊 Estatísticas
 
 <div align="center">
 
-### ♡ Programming Languages ♡
-
-<img src="https://skillicons.dev/icons?i=c,python&theme=light" />
+![stats](https://github-readme-stats.vercel.app/api?username=Thalitas-code&show_icons=true&bg_color=2D1B4E&title_color=F72585&text_color=E0AAFF&icon_color=C77DFF&border_color=7209B7)
 
 </div>
 
-| Linguagem | Aprendizado |
-|:---|:---|
-| 💙 C | Lógica, variáveis, condicionais, loops, vetores e funções. |
-| 💛 Python | Fundamentos da linguagem e lógica de programação. |
+## 📫 Contato
 
----
-
-## 🖥️ 03. Tools & Technologies
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-7209B7?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thalita-borges-16692a446)
+[![Gmail](https://img.shields.io/badge/Gmail-F72585?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thalitas.dev@gmail.com)
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=vscode,github,git,windows&theme=light" />
-
-<br><br>
-
-<img src="https://img.shields.io/badge/Visual%20Studio%20Code-Beginner-B8A2E6?style=flat-square&logo=visualstudiocode&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-Learning-DDA0DD?style=flat-square&logo=github&logoColor=white" />
-
-</div>
-
----
-
-## 🌸 04. A little about me
-
-- 🎀 **Name:** Thalita Borges
-- 💻 **Area:** Technology & Programming
-- 📚 **Currently studying:** C and Python
-- 🌱 **Hobbie:** Read Books
----
-
-## 💗 05. My coding journey
-
-<div align="center">
-
-<img width="300" src="https://media.giphy.com/media/l41lOKyKOS89YyJfq/giphy.gif" alt="Retro computer animation" />
-
-<br><br>
-
-♡ ୨୧ ♡ ୨୧ ♡
-
-*"Every expert was once a beginner."*
-
-Learning, practicing and growing every day.
-
-**Code, Learn & Grow!** ✨
-
-</div>
-
----
-
-## 🎧 06. My little corner
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/♡-Dream%20Big-FFB6D9?style=for-the-badge" />
-<img src="https://img.shields.io/badge/♡-Keep%20Learning-DDA0DD?style=for-the-badge" />
-<img src="https://img.shields.io/badge/♡-Stay%20Creative-C8A2C8?style=for-the-badge" />
-
-<br><br>
-
-```text
-     /\_/\
-    ( o.o )   just a little developer
-     > ^ <    with big dreams ♡
-```
-
-</div>
-
----
-
-<div align="center">
-
-### 💌 Thanks for visiting my profile!
-
-Obrigada por conhecer meu cantinho!  
-Espero compartilhar muitos aprendizados e projetos por aqui.
-
-**Made with ♡, books and code.**
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,30&height=120&section=footer" />
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:7209B7,100:F72585&height=100&section=footer)
 
 </div>
